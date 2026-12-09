@@ -200,7 +200,7 @@ Sat Oct 19
   12:15  Blackpool FC             1-0 (1-0)  Wigan Athletic
   15:00  Reading FC               4-1 (2-1)  Doncaster Rovers
          Nottingham Forest        1-1 (1-0)  AFC Bournemouth
-         Bolton Wanderers         1-1 (1-0)  Sheffield Wednesday
+         Bolton Wanderers         1-1 (1-1)  Sheffield Wednesday
          Watford FC               2-3 (1-2)  Derby County
          Blackburn Rovers         0-1 (0-1)  Charlton Athletic
          Barnsley FC              3-2 (3-0)  Middlesbrough FC
@@ -613,11 +613,11 @@ Tue Mar 11
   19:45  Yeovil Town              0-1 (0-1)  Ipswich Town
          Middlesbrough FC         1-1 (0-0)  Nottingham Forest
          Brighton & Hove Albion   2-0 (0-0)  Queens Park Rangers
-  20:15  Leeds United             2-4 (0-0)  Reading FC
-  20:00  Blackpool FC             1-0 (0-0)  Millwall FC
-  19:45  Doncaster Rovers         2-1 (0-0)  Watford FC
+  20:15  Leeds United             2-4 (0-1)  Reading FC
+  20:00  Blackpool FC             1-0 (1-0)  Millwall FC
+  19:45  Doncaster Rovers         2-1 (1-0)  Watford FC
          Derby County             0-0  Bolton Wanderers
-         Barnsley FC              0-3 (0-0)  Leicester City
+         Barnsley FC              0-3 (0-1)  Leicester City
 Wed Mar 12
   19:45  Birmingham City          3-3 (0-1)  Burnley FC
          Wigan Athletic           1-0 (0-0)  Sheffield Wednesday
