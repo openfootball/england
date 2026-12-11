@@ -215,12 +215,12 @@ Sat Oct 24
   Ipswich Town FC          2-2  Crystal Palace FC
   Arsenal FC               2-0  Everton FC
   Coventry City FC         1-2  Chelsea FC
-  Wimbledon FC             1-1  Tottenham Hotspur FC
   Oldham Athletic AFC      1-1  Aston Villa FC
   Queens Park Rangers FC   2-1  Leeds United FC
   Blackburn Rovers FC      0-0  Manchester United FC
   Manchester City FC       1-0  Southampton FC
 Sun Oct 25
+  Wimbledon FC             1-1  Tottenham Hotspur FC
   Liverpool FC             4-1  Norwich City FC
 
 
@@ -270,8 +270,9 @@ Sat Nov 21
   Middlesbrough FC         2-0  Wimbledon FC
   Crystal Palace FC        1-1  Nottingham Forest FC
 Sun Nov 22
-  Queens Park Rangers FC   0-1  Liverpool FC
   Southampton FC           1-1  Blackburn Rovers FC
+Mon Nov 23
+  Queens Park Rangers FC   0-1  Liverpool FC
 
 
 ▪ Matchday 17
@@ -686,8 +687,9 @@ Mon Apr 12
   Everton FC               3-5  Queens Park Rangers FC
   Sheffield Wednesday FC   5-2  Southampton FC
   Blackburn Rovers FC      2-1  Ipswich Town FC
-Wed Apr 14
+Tue Apr 13
   Oldham Athletic AFC      1-1  Sheffield United FC
+Wed Apr 14
   Norwich City FC          4-2  Leeds United FC
 
 
