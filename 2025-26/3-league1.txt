@@ -1,6 +1,6 @@
 = English League One 2025/26
 
-# Date       Fri Aug 1 2025 - Tue Dec 29 2026 (515d)
+# Date       Fri Aug 1 2025 - Sat May 2 2026 (274d)
 # Teams      24
 # Matches    552
 
@@ -72,7 +72,7 @@
   Wed Aug 20
     19:00  Bolton Wanderers        v Reading FC               1-1 (0-0)
   Tue Nov 4
-    18:45  Rotherham United        v Burton Albion
+    18:45  Rotherham United        v Burton Albion            2-2 (0-0)
 
 
 ▪ 5. Round
@@ -204,8 +204,8 @@
     18:45  Bradford City           v Lincoln City             0-0
            Mansfield Town          v Plymouth Argyle          2-0 (1-0)
   Tue Nov 25
-    18:45  Luton Town              v Huddersfield Town
-           Peterborough United     v Stevenage FC
+    18:45  Luton Town              v Huddersfield Town        2-1 (1-0)
+           Peterborough United     v Stevenage FC             0-1 (0-1)
 
 
 ▪ 13. Round
@@ -245,153 +245,163 @@
 
 ▪ 15. Round
   Thu Nov 6
-    19:00  Reading FC              v Stevenage FC           2-0 (1-0)
+    19:00  Reading FC              v Stevenage FC           1-0 (1-0)
   Sat Nov 8
-    11:30  Northampton Town        v Mansfield Town         1-1 (0-1)
-           Wycombe Wanderers       v Leyton Orient          2-1 (1-0)
-    14:00  Blackpool FC            v Cardiff City           0-2 (0-1)
-           Bolton Wanderers        v Port Vale FC           3-0 (2-0)
-           Bradford City           v Burton Albion          1-0 (0-0)
-           Doncaster Rovers        v Barnsley FC            1-2 (0-1)
-           Exeter City             v Wigan Athletic         0-1 (0-0)
-           Huddersfield Town       v Plymouth Argyle        2-0 (1-0)
-           Peterborough United     v AFC Wimbledon          3-1 (2-0)
-           Rotherham United        v Lincoln City           2-1 (1-0)
-           Stockport County        v Luton Town             2-2 (1-1)
+    11:30  Northampton Town        v Mansfield Town         2-1 (0-1)
+           Wycombe Wanderers       v Leyton Orient          4-1 (3-1)
+    14:00  Blackpool FC            v Cardiff City           3-1 (0-0)
+           Bolton Wanderers        v Port Vale FC           4-0 (2-0)
+           Bradford City           v Burton Albion          1-2 (0-2)
+           Doncaster Rovers        v Barnsley FC            1-2 (1-1)
+           Exeter City             v Wigan Athletic         1-1 (0-1)
+           Huddersfield Town       v Plymouth Argyle        3-1 (1-0)
+           Peterborough United     v AFC Wimbledon          5-0 (3-0)
+           Rotherham United        v Lincoln City           3-0 (2-0)
+           Stockport County        v Luton Town             0-3 (0-2)
 
 
 ▪ 16. Round
   Sat Nov 15
-    14:00  AFC Wimbledon           v Stockport County       0-1 (0-0)
-           Barnsley FC             v Northampton Town       2-2
-           Burton Albion           v Blackpool FC           1-2 (0-1)
-           Cardiff City            v Huddersfield Town      2-1 (1-0)
-           Leyton Orient           v Exeter City            1-1 (1-0)
-           Lincoln City            v Doncaster Rovers       2-0 (0-0)
-           Luton Town              v Rotherham United       1-0 (0-0)
-           Mansfield Town          v Peterborough United    2-4 (1-2)
-           Plymouth Argyle         v Bradford City          0-0
-           Port Vale FC            v Wycombe Wanderers      0-1 (0-1)
+    14:00  Burton Albion           v Blackpool FC           1-0 (0-0)
+           Leyton Orient           v Exeter City            2-1 (0-1)
+           Lincoln City            v Doncaster Rovers       2-1 (1-0)
+           Luton Town              v Rotherham United       0-0
+           Port Vale FC            v Wycombe Wanderers      0-0
+  Sat Dec 6
+           Cardiff City            v Huddersfield Town      3-2 (1-0)
+           Plymouth Argyle         v Bradford City          0-1 (0-0)
+  Tue Jan 20 2026
            Stevenage FC            v Bolton Wanderers       0-0
-           Wigan Athletic          v Reading FC             2-0 (1-0)
+  Tue Feb 3
+           Barnsley FC             v Northampton Town       2-2 (1-1)
+  Tue Feb 10
+           Mansfield Town          v Peterborough United    1-2 (0-0)
+           Wigan Athletic          v Reading FC             1-2 (0-0)
+  Wed Apr 15
+           AFC Wimbledon           v Stockport County       0-2 (0-0)
 
 
 ▪ 17. Round
-  Thu Nov 20
-    19:00  Peterborough United     v Stockport County       2-1 (1-1)
+  Thu Nov 20 2025
+    19:00  Peterborough United     v Stockport County       3-0 (2-0)
   Sat Nov 22
-    11:30  Exeter City             v Burton Albion          1-0 (0-0)
-           Port Vale FC            v Plymouth Argyle        1-1 (0-1)
-    14:00  AFC Wimbledon           v Wigan Athletic         0-2 (0-1)
-           Barnsley FC             v Luton Town             1-2 (0-1)
-           Bolton Wanderers        v Bradford City          1-0 (1-0)
-           Leyton Orient           v Blackpool FC           0-1 (0-0)
-           Mansfield Town          v Huddersfield Town      1-3 (0-2)
-           Northampton Town        v Cardiff City           0-2 (0-1)
-           Reading FC              v Rotherham United       1-1 (0-0)
-           Stevenage FC            v Doncaster Rovers       2-0 (1-0)
-           Wycombe Wanderers       v Lincoln City           1-0 (0-0)
+    11:30  Port Vale FC            v Plymouth Argyle        0-1 (0-0)
+    14:00  AFC Wimbledon           v Wigan Athletic         1-2 (0-0)
+           Barnsley FC             v Luton Town             5-0 (3-0)
+           Bolton Wanderers        v Bradford City          0-0
+           Leyton Orient           v Blackpool FC           1-1 (1-0)
+           Mansfield Town          v Huddersfield Town      1-3 (0-3)
+           Northampton Town        v Cardiff City           1-3 (0-1)
+           Reading FC              v Rotherham United       1-1 (0-1)
+           Stevenage FC            v Doncaster Rovers       0-0
+           Wycombe Wanderers       v Lincoln City           3-2 (2-0)
+  Tue Mar 3 2026
+           Exeter City             v Burton Albion          1-1 (0-0)
 
 
 ▪ 18. Round
-  Sat Nov 29
-    11:30  Blackpool FC            v Reading FC             2-1 (1-1)
-           Stockport County        v Barnsley FC            1-0 (0-0)
-    14:00  Bradford City           v Exeter City            2-1 (1-0)
-           Burton Albion           v Leyton Orient          2-2 (1-1)
-           Cardiff City            v Mansfield Town         3-0 (2-0)
-           Doncaster Rovers        v Peterborough United    1-3 (0-2)
-           Huddersfield Town       v AFC Wimbledon          2-0 (1-0)
-           Lincoln City            v Port Vale FC           1-0 (0-0)
-           Luton Town              v Bolton Wanderers       1-1 (1-0)
-           Plymouth Argyle         v Northampton Town       2-1 (1-1)
-           Rotherham United        v Wycombe Wanderers      1-0 (0-0)
-           Wigan Athletic          v Stevenage FC           2-0 (1-0)
+  Sat Nov 29 2025
+    11:30  Blackpool FC            v Reading FC             0-3 (0-1)
+           Stockport County        v Barnsley FC            1-1 (0-1)
+    14:00  Bradford City           v Exeter City            1-0 (1-0)
+           Burton Albion           v Leyton Orient          0-4 (0-2)
+           Cardiff City            v Mansfield Town         3-0 (1-0)
+           Doncaster Rovers        v Peterborough United    2-1 (2-0)
+           Huddersfield Town       v AFC Wimbledon          3-3 (0-1)
+           Lincoln City            v Port Vale FC           1-0 (1-0)
+           Luton Town              v Bolton Wanderers       1-1 (0-1)
+           Plymouth Argyle         v Northampton Town       0-3 (0-0)
+           Rotherham United        v Wycombe Wanderers      1-1 (0-1)
+           Wigan Athletic          v Stevenage FC           0-0
 
 
 ▪ 19. Round
+  Tue Dec 2
+           Wigan Athletic          v Burton Albion          1-0 (1-0)
   Tue Dec 9
-    18:45  Doncaster Rovers        v Stockport County       0-2 (0-1)
+    18:45  Doncaster Rovers        v Stockport County       0-2 (0-0)
            Exeter City             v AFC Wimbledon          1-0 (0-0)
-           Leyton Orient           v Luton Town             1-3 (0-2)
-           Lincoln City            v Barnsley FC            2-2 (1-1)
-           Mansfield Town          v Bolton Wanderers       1-2 (0-1)
-           Northampton Town        v Huddersfield Town      0-1 (0-1)
-           Port Vale FC            v Bradford City          0-0
-           Rotherham United        v Blackpool FC           2-0 (1-0)
-           Stevenage FC            v Cardiff City           0-2 (0-1)
-           Wigan Athletic          v Burton Albion          3-0 (2-0)
-           Wycombe Wanderers       v Plymouth Argyle        2-1 (1-0)
-    19:00  Reading FC              v Peterborough United    3-2 (2-1)
+           Leyton Orient           v Luton Town             1-1 (0-0)
+           Lincoln City            v Barnsley FC            3-1 (1-0)
+           Mansfield Town          v Bolton Wanderers       0-1 (0-1)
+           Northampton Town        v Huddersfield Town      1-1 (1-1)
+           Stevenage FC            v Cardiff City           0-1 (0-0)
+           Wycombe Wanderers       v Plymouth Argyle        0-1 (0-0)
+    19:00  Reading FC              v Peterborough United    1-2 (0-1)
+  Wed Dec 10
+           Rotherham United        v Blackpool FC           0-3 (0-2)
+  Wed Mar 11 2026
+           Port Vale FC            v Bradford City          0-2 (0-1)
 
 
 ▪ 20. Round
-  Sat Dec 13
-    11:30  AFC Wimbledon           v Mansfield Town         1-0 (0-0)
-           Huddersfield Town       v Wigan Athletic         1-0 (0-0)
-    14:00  Barnsley FC             v Leyton Orient          2-0 (1-0)
-           Blackpool FC            v Lincoln City           1-1 (0-0)
-           Bolton Wanderers        v Exeter City            2-0 (1-0)
-           Bradford City           v Reading FC             1-1 (0-1)
-           Burton Albion           v Wycombe Wanderers      1-2 (0-1)
-           Cardiff City            v Doncaster Rovers       4-0 (2-0)
-           Luton Town              v Port Vale FC           2-0 (1-0)
-           Peterborough United     v Northampton Town       3-0 (2-0)
-           Plymouth Argyle         v Rotherham United       1-2 (0-1)
-           Stockport County        v Stevenage FC           1-0 (0-0)
+  Sat Dec 13 2025
+    11:30  AFC Wimbledon           v Mansfield Town         0-0
+           Huddersfield Town       v Wigan Athletic         1-1 (1-0)
+    14:00  Barnsley FC             v Leyton Orient          3-2 (1-2)
+           Blackpool FC            v Lincoln City           2-2 (1-2)
+           Bolton Wanderers        v Exeter City            2-1 (0-1)
+           Bradford City           v Reading FC             2-0 (0-0)
+           Burton Albion           v Wycombe Wanderers      0-0
+           Cardiff City            v Doncaster Rovers       4-3 (2-2)
+           Luton Town              v Port Vale FC           2-2 (1-1)
+           Peterborough United     v Northampton Town       2-1 (1-0)
+           Plymouth Argyle         v Rotherham United       1-0 (1-0)
+           Stockport County        v Stevenage FC           1-3 (0-1)
 
 
 ▪ 21. Round
   Thu Dec 18
-    19:00  Reading FC              v Luton Town             0-1 (0-1)
+    19:00  Reading FC              v Luton Town             3-2 (1-0)
+  Fri Dec 19
+           Northampton Town        v AFC Wimbledon          3-1 (1-1)
   Sat Dec 20
-    11:30  Stevenage FC            v Burton Albion          2-1 (1-0)
-           Wigan Athletic          v Blackpool FC           1-0 (0-0)
-    14:00  Doncaster Rovers        v Plymouth Argyle        1-2 (0-1)
-           Exeter City             v Barnsley FC            1-2 (0-1)
-           Leyton Orient           v Bradford City          1-1 (1-0)
-           Lincoln City            v Cardiff City           0-1 (0-0)
-           Mansfield Town          v Stockport County       0-2 (0-1)
-           Northampton Town        v AFC Wimbledon          0-1 (0-0)
-           Port Vale FC            v Peterborough United    1-3 (0-2)
-           Rotherham United        v Huddersfield Town      1-1 (1-0)
-           Wycombe Wanderers       v Bolton Wanderers       2-2 (1-1)
+    11:30  Stevenage FC            v Burton Albion          2-2 (0-1)
+           Wigan Athletic          v Blackpool FC           0-2 (0-0)
+    14:00  Doncaster Rovers        v Plymouth Argyle        1-5 (1-3)
+           Exeter City             v Barnsley FC            3-0 (1-0)
+           Leyton Orient           v Bradford City          2-1 (1-1)
+           Lincoln City            v Cardiff City           2-1 (1-0)
+           Mansfield Town          v Stockport County       1-2 (1-1)
+           Port Vale FC            v Peterborough United    0-1 (0-0)
+           Rotherham United        v Huddersfield Town      1-3 (0-3)
+           Wycombe Wanderers       v Bolton Wanderers       2-1 (2-1)
 
 
 ▪ 22. Round
   Fri Dec 26
-    14:00  AFC Wimbledon           v Stevenage FC           2-1 (1-0)
-           Barnsley FC             v Mansfield Town         3-0 (2-0)
-           Blackpool FC            v Doncaster Rovers       2-0 (1-0)
-           Bolton Wanderers        v Rotherham United       1-0 (0-0)
-           Bradford City           v Wigan Athletic         0-1 (0-0)
-           Burton Albion           v Northampton Town       1-1 (0-1)
-           Cardiff City            v Exeter City            3-0 (2-0)
-           Huddersfield Town       v Port Vale FC           2-0 (1-0)
-           Luton Town              v Wycombe Wanderers      2-1 (1-1)
-           Peterborough United     v Leyton Orient          4-2 (2-1)
-           Plymouth Argyle         v Reading FC             1-0 (0-0)
-           Stockport County        v Lincoln City           1-0 (1-0)
+    14:00  AFC Wimbledon           v Stevenage FC           0-0
+           Barnsley FC             v Mansfield Town         2-3 (2-1)
+           Blackpool FC            v Doncaster Rovers       1-0 (1-0)
+           Bolton Wanderers        v Rotherham United       2-1 (1-0)
+           Bradford City           v Wigan Athletic         2-1 (1-0)
+           Burton Albion           v Northampton Town       5-1 (4-1)
+           Cardiff City            v Exeter City            1-0 (0-0)
+           Huddersfield Town       v Port Vale FC           5-0 (3-0)
+           Luton Town              v Wycombe Wanderers      4-0 (2-0)
+           Peterborough United     v Leyton Orient          1-0 (0-0)
+           Plymouth Argyle         v Reading FC             1-4 (0-3)
+           Stockport County        v Lincoln City           1-2 (0-1)
 
 
 ▪ 23. Round
   Mon Dec 29
-    18:45  AFC Wimbledon           v Exeter City            1-1 (0-0)
-           Barnsley FC             v Lincoln City           2-1 (1-0)
-           Blackpool FC            v Rotherham United       1-2 (0-1)
-           Bolton Wanderers        v Mansfield Town         2-0 (1-0)
+    18:45  AFC Wimbledon           v Exeter City            0-1 (0-1)
+           Barnsley FC             v Lincoln City           0-2 (0-1)
+           Blackpool FC            v Rotherham United       4-0 (2-0)
+           Bolton Wanderers        v Mansfield Town         0-1 (0-1)
            Bradford City           v Port Vale FC           1-0 (0-0)
-           Burton Albion           v Wigan Athletic         0-2 (0-1)
-           Cardiff City            v Stevenage FC           3-0 (1-0)
+           Burton Albion           v Wigan Athletic         0-2 (0-0)
+           Cardiff City            v Stevenage FC           2-1 (0-0)
            Huddersfield Town       v Northampton Town       2-0 (1-0)
-           Luton Town              v Leyton Orient          3-1 (2-0)
-           Peterborough United     v Reading FC             2-2 (1-1)
-           Plymouth Argyle         v Wycombe Wanderers      0-1 (0-0)
-           Stockport County        v Doncaster Rovers       2-0 (1-0)
+           Luton Town              v Leyton Orient          3-0 (3-0)
+           Peterborough United     v Reading FC             1-1 (0-1)
+           Plymouth Argyle         v Wycombe Wanderers      1-1 (0-1)
+           Stockport County        v Doncaster Rovers       4-2 (1-1)
 
 
 ▪ 24. Round
-  Thu Jan 1
+  Thu Jan 1 2026
     14:00  Doncaster Rovers        v Bolton Wanderers  1-1
            Exeter City             v Luton Town  1-0
            Leyton Orient           v AFC Wimbledon  1-3
